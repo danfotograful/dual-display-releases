@@ -1,0 +1,158 @@
+{                                                                                                                                                                                             
+    "version": 1,                                                                                                                                                                               
+    "presets": [                                                                                                                  
+      {                                                                                                                                                                                         
+        "id": "bg-dbfundal-01",                                                                                                                                                                 
+        "name": "dbFundal_01",                                                                                                                                                                  
+        "type": "image",                                                                                                                                                                        
+        "filename": "preset_dbfundal-01.jpg",                                                                                                                                                   
+        "url": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-01.jpg",
+        "thumbUrl": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-01-thumb.jpg",                                                                
+        "sizeBytes": 611324                                                                                                                                                                     
+      },                                                                                                                                                                                        
+      {                                                                                                                                                                                         
+        "id": "bg-dbfundal-02",                                                                                                                                                                 
+        "name": "dbFundal_02",                              
+        "type": "image",
+        "filename": "preset_dbfundal-02.jpg",
+        "url": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-02.jpg",
+        "thumbUrl": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-02-thumb.jpg",                                                                
+        "sizeBytes": 660999                                                                                                                                                                     
+      },                                                                                                                                                                                        
+      {                                                                                                                                                                                         
+        "id": "bg-dbfundal-03",                             
+        "name": "dbFundal_03",
+        "type": "image",                                                                                                                                                                        
+        "filename": "preset_dbfundal-03.jpg",
+        "url": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-03.jpg",                                                                           
+        "thumbUrl": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-03-thumb.jpg",                                                                
+        "sizeBytes": 1638193
+      },                                                                                                                                                                                        
+      {                                                     
+        "id": "bg-dbfundal-04",                                                                                                                                                                 
+        "name": "dbFundal_04",                              
+        "type": "image",
+        "filename": "preset_dbfundal-04.jpg",
+        "url": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-04.jpg",                                                                           
+        "thumbUrl": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-04-thumb.jpg",
+        "sizeBytes": 4778005                                                                                                                                                                    
+      },                                                                                                                                                                                        
+      {                                                                                                                                                                                         
+        "id": "bg-dbfundal-05",                                                                                                                                                                 
+        "name": "dbFundal_05",                              
+        "type": "image",
+        "filename": "preset_dbfundal-05.jpg",
+        "url": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-05.jpg",
+        "thumbUrl": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-05-thumb.jpg",                                                                
+        "sizeBytes": 1117100                                                                                                                                                                    
+      },                                                                                                                                                                                        
+      {                                                                                                                                                                                         
+        "id": "bg-dbfundal-06",                             
+        "name": "dbFundal_06",                                                                                                                                                                  
+        "type": "image",
+        "filename": "preset_dbfundal-06.jpg",                                                                                                                                                   
+        "url": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-06.jpg",
+        "thumbUrl": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-06-thumb.jpg",                                                                
+        "sizeBytes": 156103                                                                                                                                                                     
+      },                                                                                                                                                                                        
+      {                                                                                                                                                                                         
+        "id": "bg-dbfundal-07",                             
+        "name": "dbFundal_07",
+        "type": "image",
+        "filename": "preset_dbfundal-07.jpg",
+        "url": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-07.jpg",                                                                           
+        "thumbUrl": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-07-thumb.jpg",
+        "sizeBytes": 115955                                                                                                                                                                     
+      },                                                    
+      {                                                                                                                                                                                         
+        "id": "bg-dbfundal-08",                             
+        "name": "dbFundal_08",                                                                                                                                                                  
+        "type": "image",
+        "filename": "preset_dbfundal-08.jpg",                                                                                                                                                   
+        "url": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-08.jpg",
+        "thumbUrl": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-08-thumb.jpg",                                                                
+        "sizeBytes": 102443                                                                                                                                                                     
+      },                                                                                                                                                                                        
+      {                                                                                                                                                                                         
+        "id": "bg-dbfundal-09",                             
+        "name": "dbFundal_09",
+        "type": "image",
+        "filename": "preset_dbfundal-09.jpg",
+        "url": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-09.jpg",                                                                           
+        "thumbUrl": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-09-thumb.jpg",
+        "sizeBytes": 196255                                                                                                                                                                     
+      },                                                    
+      {                                                                                                                                                                                         
+        "id": "bg-dbfundal-10",                             
+        "name": "dbFundal_10",                                                                                                                                                                  
+        "type": "image",
+        "filename": "preset_dbfundal-10.jpg",                                                                                                                                                   
+        "url": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-10.jpg",
+        "thumbUrl": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-10-thumb.jpg",                                                                
+        "sizeBytes": 197847                                                                                                                                                                     
+      },                                                                                                                                                                                        
+      {                                                                                                                                                                                         
+        "id": "bg-dbfundal-11",                             
+        "name": "dbFundal_11",
+        "type": "image",
+        "filename": "preset_dbfundal-11.jpg",
+        "url": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-11.jpg",                                                                           
+        "thumbUrl": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-11-thumb.jpg",
+        "sizeBytes": 267863                                                                                                                                                                     
+      },                                                    
+      {                                                                                                                                                                                         
+        "id": "bg-dbfundal-12",                             
+        "name": "dbFundal_12",
+        "type": "image",                                                                                                                                                                        
+        "filename": "preset_dbfundal-12.jpg",
+        "url": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-12.jpg",                                                                           
+        "thumbUrl": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-12-thumb.jpg",                                                                
+        "sizeBytes": 242585
+      },                                                                                                                                                                                        
+      {                                                     
+        "id": "bg-dbfundal-13",                                                                                                                                                                 
+        "name": "dbFundal_13",                              
+        "type": "image",
+        "filename": "preset_dbfundal-13.jpg",
+        "url": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-13.jpg",                                                                           
+        "thumbUrl": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-13-thumb.jpg",
+        "sizeBytes": 124015                                                                                                                                                                     
+      },                                                    
+      {                                                                                                                                                                                         
+        "id": "bg-dbfundal-14",                             
+        "name": "dbFundal_14",
+        "type": "image",                                                                                                                                                                        
+        "filename": "preset_dbfundal-14.jpg",
+        "url": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-14.jpg",                                                                           
+        "thumbUrl": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-14-thumb.jpg",                                                                
+        "sizeBytes": 130410
+      },                                                                                                                                                                                        
+      {                                                     
+        "id": "bg-dbfundal-15",                                                                                                                                                                 
+        "name": "dbFundal_15",                              
+        "type": "image",
+        "filename": "preset_dbfundal-15.jpg",
+        "url": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-15.jpg",
+        "thumbUrl": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-15-thumb.jpg",                                                                
+        "sizeBytes": 144716                                                                                                                                                                     
+      },                                                                                                                                                                                        
+      {                                                                                                                                                                                         
+        "id": "bg-dbfundal-16",                             
+        "name": "dbFundal_16",
+        "type": "image",                                                                                                                                                                        
+        "filename": "preset_dbfundal-16.jpg",
+        "url": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-16.jpg",                                                                           
+        "thumbUrl": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-16-thumb.jpg",
+        "sizeBytes": 134082
+      },
+      {
+        "id": "bg-dbfundal-17",
+        "name": "dbFundal_17",
+        "type": "image",
+        "filename": "preset_dbfundal-17.jpg",
+        "url": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-17.jpg",
+        "thumbUrl": "https://github.com/danfotograful/dual-display-releases/releases/download/presets-v1/dbfundal-17-thumb.jpg",                                                                
+        "sizeBytes": 126183                                                                                                                                                                     
+      }                                                                                                                                                                                         
+    ]                                                                                                                                                                                           
+  }
